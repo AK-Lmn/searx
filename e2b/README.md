@@ -3,8 +3,8 @@
 E2B sandboxes need no card (a one-time $100 credit on the free plan) and give each port a public link. A paused sandbox is
 kept with no time limit and wakes on the next request to its link, so searx costs credit only while it answers.
 
-Measured 2026-11-29: a paused sandbox answered its first search in about 1 second. From E2B's network, Bing, Brave and
-Startpage answer; Google and DuckDuckGo refuse it.
+Measured 2026-11-29: a paused sandbox answered its first search in about 1 second. From E2B's network, Bing and Brave answer; Startpage gave broken links and is off. Google and DuckDuckGo refuse it.
+
 
 SearXNG's own image is Void Linux, which E2B templates do not support, so `e2b/Dockerfile` builds the same SearXNG
 commit on Debian with the same `settings.yml` and `flisk_gate.py`.

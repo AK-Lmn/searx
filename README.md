@@ -6,7 +6,7 @@ search.flisk.si runs on Cloudflare, and DuckDuckGo, Google and Bing block reques
 
 - **Free, no card, no API key.** It is SearXNG's own image, pinned by digest, with our `settings.yml`.
 - **Not an open proxy.** Every request except `/healthz` needs `Authorization: Bearer $FLISK_SEARX_TOKEN` ([flisk_gate.py](flisk_gate.py)). JSON output only. The HTML pages are off.
-- **Engines:** Google, Bing, DuckDuckGo, Brave, Mojeek, Startpage and Wikipedia ([settings.yml](settings.yml)).
+- **Engines:** Google, Bing, DuckDuckGo, Brave, Mojeek and Wikipedia ([settings.yml](settings.yml)).
 
 ## Run it locally
 
