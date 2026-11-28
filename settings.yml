@@ -1,0 +1,41 @@
+# SearXNG settings for search.flisk.si. Only what differs from SearXNG's defaults.
+# https://docs.searxng.org/admin/settings/
+use_default_settings:
+  engines:
+    keep_only:
+      - google
+      - bing
+      - duckduckgo
+      - brave
+      - mojeek
+      - qwant
+      - startpage
+      - wikipedia
+
+general:
+  instance_name: "searx.flisk.si"
+  enable_metrics: false
+  contact_url: "https://github.com/flisk-sh/searx/issues" # Wikipedia asks API users for one
+
+server:
+  # Set from the SEARXNG_SECRET environment variable; this placeholder is never used.
+  secret_key: "set-by-SEARXNG_SECRET"
+  limiter: false # the token gate in flisk_gate.py is the limit: only search.flisk.si gets in
+  public_instance: false
+  image_proxy: false
+  method: "GET"
+
+search:
+  safe_search: 1
+  autocomplete: ""
+  formats:
+    - json
+
+outgoing:
+  request_timeout: 3.0
+  max_request_timeout: 6.0
+  pool_connections: 50
+  pool_maxsize: 10
+
+ui:
+  static_use_hash: true
