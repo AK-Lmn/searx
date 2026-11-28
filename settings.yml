@@ -8,9 +8,23 @@ use_default_settings:
       - duckduckgo
       - brave
       - mojeek
-      - qwant
       - startpage
       - wikipedia
+
+# SearXNG ships Google, Bing and Brave disabled and Mojeek and Startpage inactive; without these lines only DuckDuckGo
+# and Wikipedia run. Tried from E2B on 2026-11-29: Bing and Brave answer, Google and DuckDuckGo refuse that network
+# (they work from others), Qwant refused, so it is left out.
+engines:
+  - name: google
+    disabled: false
+  - name: bing
+    disabled: false
+  - name: brave
+    disabled: false
+  - name: mojeek
+    inactive: false
+  - name: startpage
+    inactive: false
 
 general:
   instance_name: "searx.flisk.si"
